@@ -1,4 +1,4 @@
-// print the largest among 3 numbers
+// print the largest among 3 numbers using nested loops
 
 #include<stdio.h>
 void main(){
