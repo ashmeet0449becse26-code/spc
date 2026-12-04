@@ -1,3 +1,5 @@
+// check wether the number is zero,positive or negative //
+
 #include<stdio.h>
 void main(){
     int n;
