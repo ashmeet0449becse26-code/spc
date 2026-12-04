@@ -1,4 +1,4 @@
-// pattern printing //
+//Print an X-Shaped Star Pattern
 
 #include <stdio.h>
 /* Include other headers as needed */
