@@ -1,3 +1,5 @@
+// check odd/even using ternary operators
+
 #include<stdio.h>
 int main()
 {
