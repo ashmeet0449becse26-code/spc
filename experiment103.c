@@ -1,3 +1,5 @@
+// check if n is palindrome or not  //
+
 #include<stdio.h>
 void main(){
     int n,rev=0;
