@@ -1,3 +1,5 @@
+// Right-Angled Star Triangle
+
 #include <stdio.h>
 int main()
 { int n;
