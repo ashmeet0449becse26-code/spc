@@ -1,3 +1,5 @@
+// printing prime numbers upto n //
+
 #include<stdio.h>
 int main(){
     int n;
