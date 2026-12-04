@@ -1,3 +1,5 @@
+//  Sum of even numbers from 2 to n using functions  //
+
 #include<stdio.h>
 int sum_of_even_numbers(int n){
    
