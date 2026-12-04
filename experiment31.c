@@ -1,3 +1,5 @@
+// print an Alternating Number and Alphabet Triangle Pattern
+
 #include <stdio.h>
 /* Include other headers as needed */
 int main()
